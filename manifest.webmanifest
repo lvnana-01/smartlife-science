@@ -1,0 +1,26 @@
+{
+  "name": "智电生活8.2｜星愿科普岛",
+  "short_name": "智电生活",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2ff",
+  "theme_color": "#8a75e6",
+  "lang": "zh-CN",
+  "description": "紫色社区科普地图、8大电子知识星球、先学后测、离线问答、节电计算和互动科普",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

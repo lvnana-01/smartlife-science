@@ -1,0 +1,7 @@
+name = "smartlife-science-chat"
+main = "worker.js"
+compatibility_date = "2026-11-20"
+# 把下面网址替换成真正公开的网站Origin（没有路径、没有尾部/）
+[vars]
+ALLOWED_ORIGINS = "https://你的用户名.github.io"
+OPENAI_MODEL = "gpt-4.1-mini"
