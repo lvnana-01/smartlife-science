@@ -1841,4 +1841,6 @@ function result(){const {t,correct,errors}=session,passed=correct>=3;let prev=co
 document.addEventListener('click',e=>{const t=e.target.closest('[data-topic]');if(t){start(t.dataset.topic);return}const hit=e.target.closest('[data-result-topic]');if(hit){start(hit.dataset.resultTopic,Number(hit.dataset.resultCard)||0);return}if(e.target.closest('[data-course-close]'))close();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!overlay.hidden)close();});
 const search=get('#subject-search'),resultbox=get('#subject-results');if(search&&resultbox){search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();if(q.length<2){resultbox.innerHTML='';return}let hits=[];topics.forEach(t=>t.cards.forEach((c,i)=>{const doc=[c.title,c.explain,c.case,c.memory,t.name].join(' ').toLowerCase();if(doc.includes(q))hits.push({t,c,i})}));resultbox.innerHTML=`<div class="subject-results-title">${hits.length?`找到 ${hits.length} 条相关知识卡`:'没有找到直接匹配的知识卡，可以问问小电团'}</div>`+hits.slice(0,10).map(o=>`<button type="button" data-result-topic="${o.t.id}" data-result-card="${o.i}"><span>${o.t.icon} ${html(o.c.title)}</span><small>${html(o.t.name)} · 第${o.i+1}张 ↗</small></button>`).join('');});}
 listTopics();window.SmartLifePlanets8={topics:topics.length,cards:topics.reduce((n,t)=>n+t.cards.length,0),open:start,progress};
-})();</script></body></html>
+})();</script><script src="team-resources.js"></script>
+</body>
+</html>
